@@ -354,8 +354,8 @@ body.hesap .panel{position:static}
    p: [Peşin, 30, 60, 90]  (TL/ton)   s: arama için ölçü sayıları
    ========================================================= */
 const LISTS = {
-  SAC:   {name:"Saclar",  date:"02.12.2026"},
-  HADDE: {name:"Hadde",   date:"02.12.2026"},
+  SAC:   {name:"Saclar",  date:"03.12.2026"},
+  HADDE: {name:"Hadde",   date:"03.12.2026"},
   BP:    {name:"Boru/Profil", date:"Y 28.09 · T 26.08.2026"}
 };
 /* Boru-profil: liste fiyatı TL/mt, Y=Yücel, T=Tosçelik. İskonto (Peşin/30/60/90) + pazarlık payı +1 +1 (zincirleme) */
@@ -832,7 +832,7 @@ const DISK={ek:0,p:0};
 const D=[];
 function add(k,n,e,p,s,extra){D.push(Object.assign({k,n,e,p,s:s||[],tag:T},extra||{}));}
 
-/* ---- SACLAR (ST-37) ve HADDE ---- 02.12.2026 · Fiyat Yayın programı üretti, elle değiştirmeyin */
+/* ---- SACLAR (ST-37) ve HADDE ---- 03.12.2026 · Fiyat Yayın programı üretti, elle değiştirmeyin */
 add("SAC","1.5 mm","1000x2000",[40000,41500,43000,44600],[1.5]);
 add("SAC","1.5 mm","1250x2500",[40000,41500,43000,44600],[1.5]);
 add("SAC","1.5 mm","1500x3000",[40300,41800,43300,44900],[1.5]);
